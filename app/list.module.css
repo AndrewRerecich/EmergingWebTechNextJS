@@ -1,0 +1,36 @@
+/*StAuth10222: I Andrew Rerecich, 000845049 certify that this material is my original work. No other person's work has been used without due acknowledgement. I have not made my work available to anyone else.*/
+
+.list {
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    overflow: hidden;
+    display: inline;
+}
+
+.list li {
+    display: block;
+    margin: auto;
+    text-align: left;
+    padding: 14px 16px;
+    width: 50%;
+    text-decoration: none;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #202020;
+}
+
+.list li a {
+    display: block;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.list li a:hover {
+    background-color: #111111;
+}
+
+.list li a:active {
+    background-color: #202020;
+}
